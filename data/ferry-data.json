@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2027-01-01T14:47:48.171Z",
+    "generatedAt": "2027-01-02T13:24:17.161Z",
     "source": "https://nycferry.connexionz.net/rtt/public/utility/gtfs.aspx"
   },
   "stopAliases": {
@@ -2001,15 +2001,15 @@
   "graph": {
     "hunters-point-south": [
       {
-        "to": "greenpoint",
-        "route": "ER"
-      },
-      {
         "to": "east-34th-street",
         "route": "ER"
       },
       {
         "to": "north-williamsburg",
+        "route": "ER"
+      },
+      {
+        "to": "greenpoint",
         "route": "ER"
       },
       {
@@ -2023,11 +2023,11 @@
         "route": "ER"
       },
       {
-        "to": "north-williamsburg",
+        "to": "greenpoint",
         "route": "ER"
       },
       {
-        "to": "greenpoint",
+        "to": "north-williamsburg",
         "route": "ER"
       }
     ],
@@ -2099,37 +2099,37 @@
     ],
     "greenpoint": [
       {
-        "to": "north-williamsburg",
-        "route": "ER"
-      },
-      {
-        "to": "hunters-point-south",
-        "route": "ER"
-      },
-      {
         "to": "south-williamsburg",
         "route": "ER"
       },
       {
         "to": "east-34th-street",
         "route": "ER"
+      },
+      {
+        "to": "north-williamsburg",
+        "route": "ER"
+      },
+      {
+        "to": "hunters-point-south",
+        "route": "ER"
       }
     ],
     "north-williamsburg": [
-      {
-        "to": "south-williamsburg",
-        "route": "ER"
-      },
-      {
-        "to": "greenpoint",
-        "route": "ER"
-      },
       {
         "to": "dumbo-fulton-ferry",
         "route": "ER"
       },
       {
         "to": "hunters-point-south",
+        "route": "ER"
+      },
+      {
+        "to": "south-williamsburg",
+        "route": "ER"
+      },
+      {
+        "to": "greenpoint",
         "route": "ER"
       }
     ],
@@ -2139,11 +2139,11 @@
         "route": "ER"
       },
       {
-        "to": "south-williamsburg",
+        "to": "north-williamsburg",
         "route": "ER"
       },
       {
-        "to": "north-williamsburg",
+        "to": "south-williamsburg",
         "route": "ER"
       },
       {
@@ -2285,11 +2285,11 @@
         "route": "ER"
       },
       {
-        "to": "stuyvesant-cove",
+        "to": "sunset-park-bat",
         "route": "RS"
       },
       {
-        "to": "sunset-park-bat",
+        "to": "stuyvesant-cove",
         "route": "RS"
       },
       {
@@ -2439,11 +2439,11 @@
     ],
     "st-george": [
       {
-        "to": "battery-park-city-vesey-st",
+        "to": "bay-ridge",
         "route": "SG"
       },
       {
-        "to": "bay-ridge",
+        "to": "battery-park-city-vesey-st",
         "route": "SG"
       }
     ],
@@ -2598,29 +2598,12 @@
         1,
         1
       ],
-      "start": "20270101",
-      "end": "20270101",
-      "added": [
-        "20270101"
-      ],
-      "removed": []
-    },
-    "5": {
-      "days": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1
-      ],
       "start": "20270102",
       "end": "20270103",
       "added": [],
       "removed": []
     },
-    "6": {
+    "5": {
       "days": [
         0,
         0,
@@ -2638,7 +2621,7 @@
       ],
       "removed": []
     },
-    "7": {
+    "6": {
       "days": [
         0,
         0,
@@ -2658,4146 +2641,6 @@
     }
   },
   "schedules": [
-    {
-      "t": "3017",
-      "s": "4",
-      "r": "ER",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "09:55:00",
-          "dep": "09:55:00"
-        },
-        {
-          "id": "dumbo-fulton-ferry",
-          "sequence": 2,
-          "arr": "10:05:00",
-          "dep": "10:05:00"
-        },
-        {
-          "id": "south-williamsburg",
-          "sequence": 3,
-          "arr": "10:17:00",
-          "dep": "10:17:00"
-        },
-        {
-          "id": "north-williamsburg",
-          "sequence": 4,
-          "arr": "10:27:00",
-          "dep": "10:27:00"
-        },
-        {
-          "id": "greenpoint",
-          "sequence": 5,
-          "arr": "10:36:00",
-          "dep": "10:36:00"
-        },
-        {
-          "id": "hunters-point-south",
-          "sequence": 6,
-          "arr": "10:44:00",
-          "dep": "10:44:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 7,
-          "arr": "10:48:00",
-          "dep": "10:48:00"
-        }
-      ]
-    },
-    {
-      "t": "3018",
-      "s": "4",
-      "r": "ER",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "11:07:00",
-          "dep": "11:07:00"
-        },
-        {
-          "id": "dumbo-fulton-ferry",
-          "sequence": 2,
-          "arr": "11:17:00",
-          "dep": "11:17:00"
-        },
-        {
-          "id": "south-williamsburg",
-          "sequence": 3,
-          "arr": "11:29:00",
-          "dep": "11:29:00"
-        },
-        {
-          "id": "north-williamsburg",
-          "sequence": 4,
-          "arr": "11:39:00",
-          "dep": "11:39:00"
-        },
-        {
-          "id": "greenpoint",
-          "sequence": 5,
-          "arr": "11:48:00",
-          "dep": "11:48:00"
-        },
-        {
-          "id": "hunters-point-south",
-          "sequence": 6,
-          "arr": "11:56:00",
-          "dep": "11:56:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 7,
-          "arr": "12:00:00",
-          "dep": "12:00:00"
-        }
-      ]
-    },
-    {
-      "t": "3019",
-      "s": "4",
-      "r": "ER",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "12:07:00",
-          "dep": "12:07:00"
-        },
-        {
-          "id": "dumbo-fulton-ferry",
-          "sequence": 2,
-          "arr": "12:17:00",
-          "dep": "12:17:00"
-        },
-        {
-          "id": "south-williamsburg",
-          "sequence": 3,
-          "arr": "12:29:00",
-          "dep": "12:29:00"
-        },
-        {
-          "id": "north-williamsburg",
-          "sequence": 4,
-          "arr": "12:39:00",
-          "dep": "12:39:00"
-        },
-        {
-          "id": "greenpoint",
-          "sequence": 5,
-          "arr": "12:48:00",
-          "dep": "12:48:00"
-        },
-        {
-          "id": "hunters-point-south",
-          "sequence": 6,
-          "arr": "12:56:00",
-          "dep": "12:56:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 7,
-          "arr": "13:00:00",
-          "dep": "13:00:00"
-        }
-      ]
-    },
-    {
-      "t": "3020",
-      "s": "4",
-      "r": "ER",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "13:07:00",
-          "dep": "13:07:00"
-        },
-        {
-          "id": "dumbo-fulton-ferry",
-          "sequence": 2,
-          "arr": "13:17:00",
-          "dep": "13:17:00"
-        },
-        {
-          "id": "south-williamsburg",
-          "sequence": 3,
-          "arr": "13:29:00",
-          "dep": "13:29:00"
-        },
-        {
-          "id": "north-williamsburg",
-          "sequence": 4,
-          "arr": "13:39:00",
-          "dep": "13:39:00"
-        },
-        {
-          "id": "greenpoint",
-          "sequence": 5,
-          "arr": "13:48:00",
-          "dep": "13:48:00"
-        },
-        {
-          "id": "hunters-point-south",
-          "sequence": 6,
-          "arr": "13:56:00",
-          "dep": "13:56:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 7,
-          "arr": "14:00:00",
-          "dep": "14:00:00"
-        }
-      ]
-    },
-    {
-      "t": "3021",
-      "s": "4",
-      "r": "ER",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "14:07:00",
-          "dep": "14:07:00"
-        },
-        {
-          "id": "dumbo-fulton-ferry",
-          "sequence": 2,
-          "arr": "14:17:00",
-          "dep": "14:17:00"
-        },
-        {
-          "id": "south-williamsburg",
-          "sequence": 3,
-          "arr": "14:29:00",
-          "dep": "14:29:00"
-        },
-        {
-          "id": "north-williamsburg",
-          "sequence": 4,
-          "arr": "14:39:00",
-          "dep": "14:39:00"
-        },
-        {
-          "id": "greenpoint",
-          "sequence": 5,
-          "arr": "14:48:00",
-          "dep": "14:48:00"
-        },
-        {
-          "id": "hunters-point-south",
-          "sequence": 6,
-          "arr": "14:56:00",
-          "dep": "14:56:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 7,
-          "arr": "15:00:00",
-          "dep": "15:00:00"
-        }
-      ]
-    },
-    {
-      "t": "3022",
-      "s": "4",
-      "r": "ER",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "15:07:00",
-          "dep": "15:07:00"
-        },
-        {
-          "id": "dumbo-fulton-ferry",
-          "sequence": 2,
-          "arr": "15:17:00",
-          "dep": "15:17:00"
-        },
-        {
-          "id": "south-williamsburg",
-          "sequence": 3,
-          "arr": "15:29:00",
-          "dep": "15:29:00"
-        },
-        {
-          "id": "north-williamsburg",
-          "sequence": 4,
-          "arr": "15:39:00",
-          "dep": "15:39:00"
-        },
-        {
-          "id": "greenpoint",
-          "sequence": 5,
-          "arr": "15:48:00",
-          "dep": "15:48:00"
-        },
-        {
-          "id": "hunters-point-south",
-          "sequence": 6,
-          "arr": "15:56:00",
-          "dep": "15:56:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 7,
-          "arr": "16:00:00",
-          "dep": "16:00:00"
-        }
-      ]
-    },
-    {
-      "t": "3023",
-      "s": "4",
-      "r": "ER",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "16:07:00",
-          "dep": "16:07:00"
-        },
-        {
-          "id": "dumbo-fulton-ferry",
-          "sequence": 2,
-          "arr": "16:17:00",
-          "dep": "16:17:00"
-        },
-        {
-          "id": "south-williamsburg",
-          "sequence": 3,
-          "arr": "16:29:00",
-          "dep": "16:29:00"
-        },
-        {
-          "id": "north-williamsburg",
-          "sequence": 4,
-          "arr": "16:39:00",
-          "dep": "16:39:00"
-        },
-        {
-          "id": "greenpoint",
-          "sequence": 5,
-          "arr": "16:48:00",
-          "dep": "16:48:00"
-        },
-        {
-          "id": "hunters-point-south",
-          "sequence": 6,
-          "arr": "16:56:00",
-          "dep": "16:56:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 7,
-          "arr": "17:00:00",
-          "dep": "17:00:00"
-        }
-      ]
-    },
-    {
-      "t": "3024",
-      "s": "4",
-      "r": "ER",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "17:07:00",
-          "dep": "17:07:00"
-        },
-        {
-          "id": "dumbo-fulton-ferry",
-          "sequence": 2,
-          "arr": "17:17:00",
-          "dep": "17:17:00"
-        },
-        {
-          "id": "south-williamsburg",
-          "sequence": 3,
-          "arr": "17:29:00",
-          "dep": "17:29:00"
-        },
-        {
-          "id": "north-williamsburg",
-          "sequence": 4,
-          "arr": "17:39:00",
-          "dep": "17:39:00"
-        },
-        {
-          "id": "greenpoint",
-          "sequence": 5,
-          "arr": "17:48:00",
-          "dep": "17:48:00"
-        },
-        {
-          "id": "hunters-point-south",
-          "sequence": 6,
-          "arr": "17:56:00",
-          "dep": "17:56:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 7,
-          "arr": "18:00:00",
-          "dep": "18:00:00"
-        }
-      ]
-    },
-    {
-      "t": "3025",
-      "s": "4",
-      "r": "ER",
-      "stops": [
-        {
-          "id": "east-34th-street",
-          "sequence": 1,
-          "arr": "10:04:00",
-          "dep": "10:04:00"
-        },
-        {
-          "id": "hunters-point-south",
-          "sequence": 2,
-          "arr": "10:12:00",
-          "dep": "10:12:00"
-        },
-        {
-          "id": "greenpoint",
-          "sequence": 3,
-          "arr": "10:21:00",
-          "dep": "10:21:00"
-        },
-        {
-          "id": "north-williamsburg",
-          "sequence": 4,
-          "arr": "10:31:00",
-          "dep": "10:31:00"
-        },
-        {
-          "id": "south-williamsburg",
-          "sequence": 5,
-          "arr": "10:40:00",
-          "dep": "10:40:00"
-        },
-        {
-          "id": "dumbo-fulton-ferry",
-          "sequence": 6,
-          "arr": "10:54:00",
-          "dep": "10:54:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 7,
-          "arr": "10:58:00",
-          "dep": "10:58:00"
-        }
-      ]
-    },
-    {
-      "t": "3026",
-      "s": "4",
-      "r": "ER",
-      "stops": [
-        {
-          "id": "east-34th-street",
-          "sequence": 1,
-          "arr": "10:52:00",
-          "dep": "10:52:00"
-        },
-        {
-          "id": "hunters-point-south",
-          "sequence": 2,
-          "arr": "11:00:00",
-          "dep": "11:00:00"
-        },
-        {
-          "id": "greenpoint",
-          "sequence": 3,
-          "arr": "11:09:00",
-          "dep": "11:09:00"
-        },
-        {
-          "id": "north-williamsburg",
-          "sequence": 4,
-          "arr": "11:19:00",
-          "dep": "11:19:00"
-        },
-        {
-          "id": "south-williamsburg",
-          "sequence": 5,
-          "arr": "11:28:00",
-          "dep": "11:28:00"
-        },
-        {
-          "id": "dumbo-fulton-ferry",
-          "sequence": 6,
-          "arr": "11:42:00",
-          "dep": "11:42:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 7,
-          "arr": "11:46:00",
-          "dep": "11:46:00"
-        }
-      ]
-    },
-    {
-      "t": "3027",
-      "s": "4",
-      "r": "ER",
-      "stops": [
-        {
-          "id": "east-34th-street",
-          "sequence": 1,
-          "arr": "12:04:00",
-          "dep": "12:04:00"
-        },
-        {
-          "id": "hunters-point-south",
-          "sequence": 2,
-          "arr": "12:12:00",
-          "dep": "12:12:00"
-        },
-        {
-          "id": "greenpoint",
-          "sequence": 3,
-          "arr": "12:21:00",
-          "dep": "12:21:00"
-        },
-        {
-          "id": "north-williamsburg",
-          "sequence": 4,
-          "arr": "12:31:00",
-          "dep": "12:31:00"
-        },
-        {
-          "id": "south-williamsburg",
-          "sequence": 5,
-          "arr": "12:40:00",
-          "dep": "12:40:00"
-        },
-        {
-          "id": "dumbo-fulton-ferry",
-          "sequence": 6,
-          "arr": "12:54:00",
-          "dep": "12:54:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 7,
-          "arr": "12:58:00",
-          "dep": "12:58:00"
-        }
-      ]
-    },
-    {
-      "t": "3028",
-      "s": "4",
-      "r": "ER",
-      "stops": [
-        {
-          "id": "east-34th-street",
-          "sequence": 1,
-          "arr": "13:04:00",
-          "dep": "13:04:00"
-        },
-        {
-          "id": "hunters-point-south",
-          "sequence": 2,
-          "arr": "13:12:00",
-          "dep": "13:12:00"
-        },
-        {
-          "id": "greenpoint",
-          "sequence": 3,
-          "arr": "13:21:00",
-          "dep": "13:21:00"
-        },
-        {
-          "id": "north-williamsburg",
-          "sequence": 4,
-          "arr": "13:31:00",
-          "dep": "13:31:00"
-        },
-        {
-          "id": "south-williamsburg",
-          "sequence": 5,
-          "arr": "13:40:00",
-          "dep": "13:40:00"
-        },
-        {
-          "id": "dumbo-fulton-ferry",
-          "sequence": 6,
-          "arr": "13:54:00",
-          "dep": "13:54:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 7,
-          "arr": "13:58:00",
-          "dep": "13:58:00"
-        }
-      ]
-    },
-    {
-      "t": "3029",
-      "s": "4",
-      "r": "ER",
-      "stops": [
-        {
-          "id": "east-34th-street",
-          "sequence": 1,
-          "arr": "14:04:00",
-          "dep": "14:04:00"
-        },
-        {
-          "id": "hunters-point-south",
-          "sequence": 2,
-          "arr": "14:12:00",
-          "dep": "14:12:00"
-        },
-        {
-          "id": "greenpoint",
-          "sequence": 3,
-          "arr": "14:21:00",
-          "dep": "14:21:00"
-        },
-        {
-          "id": "north-williamsburg",
-          "sequence": 4,
-          "arr": "14:31:00",
-          "dep": "14:31:00"
-        },
-        {
-          "id": "south-williamsburg",
-          "sequence": 5,
-          "arr": "14:40:00",
-          "dep": "14:40:00"
-        },
-        {
-          "id": "dumbo-fulton-ferry",
-          "sequence": 6,
-          "arr": "14:54:00",
-          "dep": "14:54:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 7,
-          "arr": "14:58:00",
-          "dep": "14:58:00"
-        }
-      ]
-    },
-    {
-      "t": "3030",
-      "s": "4",
-      "r": "ER",
-      "stops": [
-        {
-          "id": "east-34th-street",
-          "sequence": 1,
-          "arr": "15:04:00",
-          "dep": "15:04:00"
-        },
-        {
-          "id": "hunters-point-south",
-          "sequence": 2,
-          "arr": "15:12:00",
-          "dep": "15:12:00"
-        },
-        {
-          "id": "greenpoint",
-          "sequence": 3,
-          "arr": "15:21:00",
-          "dep": "15:21:00"
-        },
-        {
-          "id": "north-williamsburg",
-          "sequence": 4,
-          "arr": "15:31:00",
-          "dep": "15:31:00"
-        },
-        {
-          "id": "south-williamsburg",
-          "sequence": 5,
-          "arr": "15:40:00",
-          "dep": "15:40:00"
-        },
-        {
-          "id": "dumbo-fulton-ferry",
-          "sequence": 6,
-          "arr": "15:54:00",
-          "dep": "15:54:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 7,
-          "arr": "15:58:00",
-          "dep": "15:58:00"
-        }
-      ]
-    },
-    {
-      "t": "3031",
-      "s": "4",
-      "r": "ER",
-      "stops": [
-        {
-          "id": "east-34th-street",
-          "sequence": 1,
-          "arr": "16:04:00",
-          "dep": "16:04:00"
-        },
-        {
-          "id": "hunters-point-south",
-          "sequence": 2,
-          "arr": "16:12:00",
-          "dep": "16:12:00"
-        },
-        {
-          "id": "greenpoint",
-          "sequence": 3,
-          "arr": "16:21:00",
-          "dep": "16:21:00"
-        },
-        {
-          "id": "north-williamsburg",
-          "sequence": 4,
-          "arr": "16:31:00",
-          "dep": "16:31:00"
-        },
-        {
-          "id": "south-williamsburg",
-          "sequence": 5,
-          "arr": "16:40:00",
-          "dep": "16:40:00"
-        },
-        {
-          "id": "dumbo-fulton-ferry",
-          "sequence": 6,
-          "arr": "16:54:00",
-          "dep": "16:54:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 7,
-          "arr": "16:58:00",
-          "dep": "16:58:00"
-        }
-      ]
-    },
-    {
-      "t": "3032",
-      "s": "4",
-      "r": "ER",
-      "stops": [
-        {
-          "id": "east-34th-street",
-          "sequence": 1,
-          "arr": "17:04:00",
-          "dep": "17:04:00"
-        },
-        {
-          "id": "hunters-point-south",
-          "sequence": 2,
-          "arr": "17:12:00",
-          "dep": "17:12:00"
-        },
-        {
-          "id": "greenpoint",
-          "sequence": 3,
-          "arr": "17:21:00",
-          "dep": "17:21:00"
-        },
-        {
-          "id": "north-williamsburg",
-          "sequence": 4,
-          "arr": "17:31:00",
-          "dep": "17:31:00"
-        },
-        {
-          "id": "south-williamsburg",
-          "sequence": 5,
-          "arr": "17:40:00",
-          "dep": "17:40:00"
-        },
-        {
-          "id": "dumbo-fulton-ferry",
-          "sequence": 6,
-          "arr": "17:54:00",
-          "dep": "17:54:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 7,
-          "arr": "17:58:00",
-          "dep": "17:58:00"
-        }
-      ]
-    },
-    {
-      "t": "3033",
-      "s": "4",
-      "r": "RS",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "10:02:00",
-          "dep": "10:02:00"
-        },
-        {
-          "id": "stuyvesant-cove",
-          "sequence": 2,
-          "arr": "10:16:00",
-          "dep": "10:16:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 3,
-          "arr": "10:25:00",
-          "dep": "10:25:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 4,
-          "arr": "10:37:00",
-          "dep": "10:37:00"
-        },
-        {
-          "id": "soundview",
-          "sequence": 5,
-          "arr": "10:56:00",
-          "dep": "10:56:00"
-        },
-        {
-          "id": "ferry-point-park",
-          "sequence": 6,
-          "arr": "10:59:00",
-          "dep": "10:59:00"
-        }
-      ]
-    },
-    {
-      "t": "3034",
-      "s": "4",
-      "r": "RS",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "11:08:00",
-          "dep": "11:08:00"
-        },
-        {
-          "id": "stuyvesant-cove",
-          "sequence": 2,
-          "arr": "11:22:00",
-          "dep": "11:22:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 3,
-          "arr": "11:31:00",
-          "dep": "11:31:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 4,
-          "arr": "11:43:00",
-          "dep": "11:43:00"
-        },
-        {
-          "id": "soundview",
-          "sequence": 5,
-          "arr": "12:02:00",
-          "dep": "12:02:00"
-        },
-        {
-          "id": "ferry-point-park",
-          "sequence": 6,
-          "arr": "12:05:00",
-          "dep": "12:05:00"
-        }
-      ]
-    },
-    {
-      "t": "3035",
-      "s": "4",
-      "r": "RS",
-      "stops": [
-        {
-          "id": "beach-channel-dr-beach-108th-street",
-          "sequence": 1,
-          "arr": "11:08:00",
-          "dep": "11:08:00"
-        },
-        {
-          "id": "sunset-park-bat",
-          "sequence": 2,
-          "arr": "11:50:00",
-          "dep": "11:50:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 3,
-          "arr": "12:11:00",
-          "dep": "12:11:00"
-        },
-        {
-          "id": "stuyvesant-cove",
-          "sequence": 4,
-          "arr": "12:25:00",
-          "dep": "12:25:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 5,
-          "arr": "12:34:00",
-          "dep": "12:34:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 6,
-          "arr": "12:46:00",
-          "dep": "12:46:00"
-        },
-        {
-          "id": "soundview",
-          "sequence": 7,
-          "arr": "13:05:00",
-          "dep": "13:05:00"
-        },
-        {
-          "id": "ferry-point-park",
-          "sequence": 8,
-          "arr": "13:08:00",
-          "dep": "13:08:00"
-        }
-      ]
-    },
-    {
-      "t": "3036",
-      "s": "4",
-      "r": "RS",
-      "stops": [
-        {
-          "id": "beach-channel-dr-beach-108th-street",
-          "sequence": 1,
-          "arr": "12:14:00",
-          "dep": "12:14:00"
-        },
-        {
-          "id": "sunset-park-bat",
-          "sequence": 2,
-          "arr": "12:56:00",
-          "dep": "12:56:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 3,
-          "arr": "13:17:00",
-          "dep": "13:17:00"
-        },
-        {
-          "id": "stuyvesant-cove",
-          "sequence": 4,
-          "arr": "13:31:00",
-          "dep": "13:31:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 5,
-          "arr": "13:40:00",
-          "dep": "13:40:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 6,
-          "arr": "13:52:00",
-          "dep": "13:52:00"
-        },
-        {
-          "id": "soundview",
-          "sequence": 7,
-          "arr": "14:11:00",
-          "dep": "14:11:00"
-        },
-        {
-          "id": "ferry-point-park",
-          "sequence": 8,
-          "arr": "14:14:00",
-          "dep": "14:14:00"
-        }
-      ]
-    },
-    {
-      "t": "3037",
-      "s": "4",
-      "r": "RS",
-      "stops": [
-        {
-          "id": "beach-channel-dr-beach-108th-street",
-          "sequence": 1,
-          "arr": "13:20:00",
-          "dep": "13:20:00"
-        },
-        {
-          "id": "sunset-park-bat",
-          "sequence": 2,
-          "arr": "14:02:00",
-          "dep": "14:02:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 3,
-          "arr": "14:23:00",
-          "dep": "14:23:00"
-        },
-        {
-          "id": "stuyvesant-cove",
-          "sequence": 4,
-          "arr": "14:37:00",
-          "dep": "14:37:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 5,
-          "arr": "14:46:00",
-          "dep": "14:46:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 6,
-          "arr": "14:58:00",
-          "dep": "14:58:00"
-        },
-        {
-          "id": "soundview",
-          "sequence": 7,
-          "arr": "15:17:00",
-          "dep": "15:17:00"
-        },
-        {
-          "id": "ferry-point-park",
-          "sequence": 8,
-          "arr": "15:20:00",
-          "dep": "15:20:00"
-        }
-      ]
-    },
-    {
-      "t": "3038",
-      "s": "4",
-      "r": "RS",
-      "stops": [
-        {
-          "id": "beach-channel-dr-beach-108th-street",
-          "sequence": 1,
-          "arr": "14:26:00",
-          "dep": "14:26:00"
-        },
-        {
-          "id": "sunset-park-bat",
-          "sequence": 2,
-          "arr": "15:08:00",
-          "dep": "15:08:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 3,
-          "arr": "15:29:00",
-          "dep": "15:29:00"
-        },
-        {
-          "id": "stuyvesant-cove",
-          "sequence": 4,
-          "arr": "15:43:00",
-          "dep": "15:43:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 5,
-          "arr": "15:52:00",
-          "dep": "15:52:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 6,
-          "arr": "16:04:00",
-          "dep": "16:04:00"
-        },
-        {
-          "id": "soundview",
-          "sequence": 7,
-          "arr": "16:23:00",
-          "dep": "16:23:00"
-        },
-        {
-          "id": "ferry-point-park",
-          "sequence": 8,
-          "arr": "16:26:00",
-          "dep": "16:26:00"
-        }
-      ]
-    },
-    {
-      "t": "3039",
-      "s": "4",
-      "r": "RS",
-      "stops": [
-        {
-          "id": "beach-channel-dr-beach-108th-street",
-          "sequence": 1,
-          "arr": "15:32:00",
-          "dep": "15:32:00"
-        },
-        {
-          "id": "sunset-park-bat",
-          "sequence": 2,
-          "arr": "16:14:00",
-          "dep": "16:14:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 3,
-          "arr": "16:35:00",
-          "dep": "16:35:00"
-        },
-        {
-          "id": "stuyvesant-cove",
-          "sequence": 4,
-          "arr": "16:49:00",
-          "dep": "16:49:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 5,
-          "arr": "16:58:00",
-          "dep": "16:58:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 6,
-          "arr": "17:10:00",
-          "dep": "17:10:00"
-        },
-        {
-          "id": "soundview",
-          "sequence": 7,
-          "arr": "17:29:00",
-          "dep": "17:29:00"
-        },
-        {
-          "id": "ferry-point-park",
-          "sequence": 8,
-          "arr": "17:32:00",
-          "dep": "17:32:00"
-        }
-      ]
-    },
-    {
-      "t": "3040",
-      "s": "4",
-      "r": "RS",
-      "stops": [
-        {
-          "id": "beach-channel-dr-beach-108th-street",
-          "sequence": 1,
-          "arr": "16:38:00",
-          "dep": "16:38:00"
-        },
-        {
-          "id": "sunset-park-bat",
-          "sequence": 2,
-          "arr": "17:20:00",
-          "dep": "17:20:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 3,
-          "arr": "17:41:00",
-          "dep": "17:41:00"
-        },
-        {
-          "id": "stuyvesant-cove",
-          "sequence": 4,
-          "arr": "17:55:00",
-          "dep": "17:55:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 5,
-          "arr": "18:04:00",
-          "dep": "18:04:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 6,
-          "arr": "18:16:00",
-          "dep": "18:16:00"
-        },
-        {
-          "id": "soundview",
-          "sequence": 7,
-          "arr": "18:35:00",
-          "dep": "18:35:00"
-        },
-        {
-          "id": "ferry-point-park",
-          "sequence": 8,
-          "arr": "18:38:00",
-          "dep": "18:38:00"
-        }
-      ]
-    },
-    {
-      "t": "3041",
-      "s": "4",
-      "r": "RS",
-      "stops": [
-        {
-          "id": "beach-channel-dr-beach-108th-street",
-          "sequence": 1,
-          "arr": "17:44:00",
-          "dep": "17:44:00"
-        },
-        {
-          "id": "sunset-park-bat",
-          "sequence": 2,
-          "arr": "18:26:00",
-          "dep": "18:26:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 3,
-          "arr": "18:39:00",
-          "dep": "18:39:00"
-        }
-      ]
-    },
-    {
-      "t": "3042",
-      "s": "4",
-      "r": "RS",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "10:00:00",
-          "dep": "10:00:00"
-        },
-        {
-          "id": "sunset-park-bat",
-          "sequence": 2,
-          "arr": "10:18:00",
-          "dep": "10:18:00"
-        },
-        {
-          "id": "beach-channel-dr-beach-108th-street",
-          "sequence": 3,
-          "arr": "10:57:00",
-          "dep": "10:57:00"
-        }
-      ]
-    },
-    {
-      "t": "3043",
-      "s": "4",
-      "r": "RS",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "11:06:00",
-          "dep": "11:06:00"
-        },
-        {
-          "id": "sunset-park-bat",
-          "sequence": 2,
-          "arr": "11:24:00",
-          "dep": "11:24:00"
-        },
-        {
-          "id": "beach-channel-dr-beach-108th-street",
-          "sequence": 3,
-          "arr": "12:03:00",
-          "dep": "12:03:00"
-        }
-      ]
-    },
-    {
-      "t": "3044",
-      "s": "4",
-      "r": "RS",
-      "stops": [
-        {
-          "id": "ferry-point-park",
-          "sequence": 1,
-          "arr": "11:05:00",
-          "dep": "11:05:00"
-        },
-        {
-          "id": "soundview",
-          "sequence": 2,
-          "arr": "11:13:00",
-          "dep": "11:13:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 3,
-          "arr": "11:32:00",
-          "dep": "11:32:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 4,
-          "arr": "11:46:00",
-          "dep": "11:46:00"
-        },
-        {
-          "id": "stuyvesant-cove",
-          "sequence": 5,
-          "arr": "11:53:00",
-          "dep": "11:53:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 6,
-          "arr": "12:12:00",
-          "dep": "12:12:00"
-        },
-        {
-          "id": "sunset-park-bat",
-          "sequence": 7,
-          "arr": "12:30:00",
-          "dep": "12:30:00"
-        },
-        {
-          "id": "beach-channel-dr-beach-108th-street",
-          "sequence": 8,
-          "arr": "13:09:00",
-          "dep": "13:09:00"
-        }
-      ]
-    },
-    {
-      "t": "3045",
-      "s": "4",
-      "r": "RS",
-      "stops": [
-        {
-          "id": "ferry-point-park",
-          "sequence": 1,
-          "arr": "12:11:00",
-          "dep": "12:11:00"
-        },
-        {
-          "id": "soundview",
-          "sequence": 2,
-          "arr": "12:19:00",
-          "dep": "12:19:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 3,
-          "arr": "12:38:00",
-          "dep": "12:38:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 4,
-          "arr": "12:52:00",
-          "dep": "12:52:00"
-        },
-        {
-          "id": "stuyvesant-cove",
-          "sequence": 5,
-          "arr": "12:59:00",
-          "dep": "12:59:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 6,
-          "arr": "13:18:00",
-          "dep": "13:18:00"
-        },
-        {
-          "id": "sunset-park-bat",
-          "sequence": 7,
-          "arr": "13:36:00",
-          "dep": "13:36:00"
-        },
-        {
-          "id": "beach-channel-dr-beach-108th-street",
-          "sequence": 8,
-          "arr": "14:15:00",
-          "dep": "14:15:00"
-        }
-      ]
-    },
-    {
-      "t": "3046",
-      "s": "4",
-      "r": "RS",
-      "stops": [
-        {
-          "id": "ferry-point-park",
-          "sequence": 1,
-          "arr": "13:14:00",
-          "dep": "13:14:00"
-        },
-        {
-          "id": "soundview",
-          "sequence": 2,
-          "arr": "13:22:00",
-          "dep": "13:22:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 3,
-          "arr": "13:41:00",
-          "dep": "13:41:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 4,
-          "arr": "13:55:00",
-          "dep": "13:55:00"
-        },
-        {
-          "id": "stuyvesant-cove",
-          "sequence": 5,
-          "arr": "14:02:00",
-          "dep": "14:02:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 6,
-          "arr": "14:21:00",
-          "dep": "14:21:00"
-        },
-        {
-          "id": "sunset-park-bat",
-          "sequence": 7,
-          "arr": "14:39:00",
-          "dep": "14:39:00"
-        },
-        {
-          "id": "beach-channel-dr-beach-108th-street",
-          "sequence": 8,
-          "arr": "15:18:00",
-          "dep": "15:18:00"
-        }
-      ]
-    },
-    {
-      "t": "3047",
-      "s": "4",
-      "r": "RS",
-      "stops": [
-        {
-          "id": "ferry-point-park",
-          "sequence": 1,
-          "arr": "14:20:00",
-          "dep": "14:20:00"
-        },
-        {
-          "id": "soundview",
-          "sequence": 2,
-          "arr": "14:28:00",
-          "dep": "14:28:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 3,
-          "arr": "14:47:00",
-          "dep": "14:47:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 4,
-          "arr": "15:01:00",
-          "dep": "15:01:00"
-        },
-        {
-          "id": "stuyvesant-cove",
-          "sequence": 5,
-          "arr": "15:08:00",
-          "dep": "15:08:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 6,
-          "arr": "15:27:00",
-          "dep": "15:27:00"
-        },
-        {
-          "id": "sunset-park-bat",
-          "sequence": 7,
-          "arr": "15:45:00",
-          "dep": "15:45:00"
-        },
-        {
-          "id": "beach-channel-dr-beach-108th-street",
-          "sequence": 8,
-          "arr": "16:24:00",
-          "dep": "16:24:00"
-        }
-      ]
-    },
-    {
-      "t": "3048",
-      "s": "4",
-      "r": "RS",
-      "stops": [
-        {
-          "id": "ferry-point-park",
-          "sequence": 1,
-          "arr": "15:26:00",
-          "dep": "15:26:00"
-        },
-        {
-          "id": "soundview",
-          "sequence": 2,
-          "arr": "15:34:00",
-          "dep": "15:34:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 3,
-          "arr": "15:53:00",
-          "dep": "15:53:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 4,
-          "arr": "16:07:00",
-          "dep": "16:07:00"
-        },
-        {
-          "id": "stuyvesant-cove",
-          "sequence": 5,
-          "arr": "16:14:00",
-          "dep": "16:14:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 6,
-          "arr": "16:33:00",
-          "dep": "16:33:00"
-        },
-        {
-          "id": "sunset-park-bat",
-          "sequence": 7,
-          "arr": "16:51:00",
-          "dep": "16:51:00"
-        },
-        {
-          "id": "beach-channel-dr-beach-108th-street",
-          "sequence": 8,
-          "arr": "17:30:00",
-          "dep": "17:30:00"
-        }
-      ]
-    },
-    {
-      "t": "3049",
-      "s": "4",
-      "r": "RS",
-      "stops": [
-        {
-          "id": "ferry-point-park",
-          "sequence": 1,
-          "arr": "16:32:00",
-          "dep": "16:32:00"
-        },
-        {
-          "id": "soundview",
-          "sequence": 2,
-          "arr": "16:40:00",
-          "dep": "16:40:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 3,
-          "arr": "16:59:00",
-          "dep": "16:59:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 4,
-          "arr": "17:13:00",
-          "dep": "17:13:00"
-        },
-        {
-          "id": "stuyvesant-cove",
-          "sequence": 5,
-          "arr": "17:20:00",
-          "dep": "17:20:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 6,
-          "arr": "17:39:00",
-          "dep": "17:39:00"
-        },
-        {
-          "id": "sunset-park-bat",
-          "sequence": 7,
-          "arr": "17:57:00",
-          "dep": "17:57:00"
-        },
-        {
-          "id": "beach-channel-dr-beach-108th-street",
-          "sequence": 8,
-          "arr": "18:36:00",
-          "dep": "18:36:00"
-        }
-      ]
-    },
-    {
-      "t": "3050",
-      "s": "4",
-      "r": "RS",
-      "stops": [
-        {
-          "id": "ferry-point-park",
-          "sequence": 1,
-          "arr": "17:38:00",
-          "dep": "17:38:00"
-        },
-        {
-          "id": "soundview",
-          "sequence": 2,
-          "arr": "17:46:00",
-          "dep": "17:46:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 3,
-          "arr": "18:05:00",
-          "dep": "18:05:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 4,
-          "arr": "18:19:00",
-          "dep": "18:19:00"
-        },
-        {
-          "id": "stuyvesant-cove",
-          "sequence": 5,
-          "arr": "18:26:00",
-          "dep": "18:26:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 6,
-          "arr": "18:37:00",
-          "dep": "18:37:00"
-        }
-      ]
-    },
-    {
-      "t": "3051",
-      "s": "4",
-      "r": "SG",
-      "stops": [
-        {
-          "id": "midtown-west-39th-st-pier-79",
-          "sequence": 1,
-          "arr": "09:39:00",
-          "dep": "09:39:00"
-        },
-        {
-          "id": "battery-park-city-vesey-st",
-          "sequence": 2,
-          "arr": "09:54:00",
-          "dep": "09:54:00"
-        },
-        {
-          "id": "st-george",
-          "sequence": 3,
-          "arr": "10:15:00",
-          "dep": "10:15:00"
-        },
-        {
-          "id": "bay-ridge",
-          "sequence": 4,
-          "arr": "10:25:00",
-          "dep": "10:25:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 5,
-          "arr": "10:41:00",
-          "dep": "10:41:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 6,
-          "arr": "10:45:00",
-          "dep": "10:45:00"
-        }
-      ]
-    },
-    {
-      "t": "3052",
-      "s": "4",
-      "r": "SG",
-      "stops": [
-        {
-          "id": "midtown-west-39th-st-pier-79",
-          "sequence": 1,
-          "arr": "10:27:00",
-          "dep": "10:27:00"
-        },
-        {
-          "id": "battery-park-city-vesey-st",
-          "sequence": 2,
-          "arr": "10:42:00",
-          "dep": "10:42:00"
-        },
-        {
-          "id": "st-george",
-          "sequence": 3,
-          "arr": "11:03:00",
-          "dep": "11:03:00"
-        },
-        {
-          "id": "bay-ridge",
-          "sequence": 4,
-          "arr": "11:13:00",
-          "dep": "11:13:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 5,
-          "arr": "11:29:00",
-          "dep": "11:29:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 6,
-          "arr": "11:33:00",
-          "dep": "11:33:00"
-        }
-      ]
-    },
-    {
-      "t": "3053",
-      "s": "4",
-      "r": "SG",
-      "stops": [
-        {
-          "id": "midtown-west-39th-st-pier-79",
-          "sequence": 1,
-          "arr": "11:15:00",
-          "dep": "11:15:00"
-        },
-        {
-          "id": "battery-park-city-vesey-st",
-          "sequence": 2,
-          "arr": "11:30:00",
-          "dep": "11:30:00"
-        },
-        {
-          "id": "st-george",
-          "sequence": 3,
-          "arr": "11:51:00",
-          "dep": "11:51:00"
-        },
-        {
-          "id": "bay-ridge",
-          "sequence": 4,
-          "arr": "12:01:00",
-          "dep": "12:01:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 5,
-          "arr": "12:17:00",
-          "dep": "12:17:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 6,
-          "arr": "12:21:00",
-          "dep": "12:21:00"
-        }
-      ]
-    },
-    {
-      "t": "3054",
-      "s": "4",
-      "r": "SG",
-      "stops": [
-        {
-          "id": "midtown-west-39th-st-pier-79",
-          "sequence": 1,
-          "arr": "12:03:00",
-          "dep": "12:03:00"
-        },
-        {
-          "id": "battery-park-city-vesey-st",
-          "sequence": 2,
-          "arr": "12:18:00",
-          "dep": "12:18:00"
-        },
-        {
-          "id": "st-george",
-          "sequence": 3,
-          "arr": "12:39:00",
-          "dep": "12:39:00"
-        },
-        {
-          "id": "bay-ridge",
-          "sequence": 4,
-          "arr": "12:49:00",
-          "dep": "12:49:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 5,
-          "arr": "13:05:00",
-          "dep": "13:05:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 6,
-          "arr": "13:09:00",
-          "dep": "13:09:00"
-        }
-      ]
-    },
-    {
-      "t": "3055",
-      "s": "4",
-      "r": "SG",
-      "stops": [
-        {
-          "id": "midtown-west-39th-st-pier-79",
-          "sequence": 1,
-          "arr": "12:51:00",
-          "dep": "12:51:00"
-        },
-        {
-          "id": "battery-park-city-vesey-st",
-          "sequence": 2,
-          "arr": "13:06:00",
-          "dep": "13:06:00"
-        },
-        {
-          "id": "st-george",
-          "sequence": 3,
-          "arr": "13:27:00",
-          "dep": "13:27:00"
-        },
-        {
-          "id": "bay-ridge",
-          "sequence": 4,
-          "arr": "13:37:00",
-          "dep": "13:37:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 5,
-          "arr": "13:53:00",
-          "dep": "13:53:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 6,
-          "arr": "13:57:00",
-          "dep": "13:57:00"
-        }
-      ]
-    },
-    {
-      "t": "3056",
-      "s": "4",
-      "r": "SG",
-      "stops": [
-        {
-          "id": "midtown-west-39th-st-pier-79",
-          "sequence": 1,
-          "arr": "13:39:00",
-          "dep": "13:39:00"
-        },
-        {
-          "id": "battery-park-city-vesey-st",
-          "sequence": 2,
-          "arr": "13:54:00",
-          "dep": "13:54:00"
-        },
-        {
-          "id": "st-george",
-          "sequence": 3,
-          "arr": "14:15:00",
-          "dep": "14:15:00"
-        },
-        {
-          "id": "bay-ridge",
-          "sequence": 4,
-          "arr": "14:25:00",
-          "dep": "14:25:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 5,
-          "arr": "14:41:00",
-          "dep": "14:41:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 6,
-          "arr": "14:45:00",
-          "dep": "14:45:00"
-        }
-      ]
-    },
-    {
-      "t": "3057",
-      "s": "4",
-      "r": "SG",
-      "stops": [
-        {
-          "id": "midtown-west-39th-st-pier-79",
-          "sequence": 1,
-          "arr": "14:27:00",
-          "dep": "14:27:00"
-        },
-        {
-          "id": "battery-park-city-vesey-st",
-          "sequence": 2,
-          "arr": "14:42:00",
-          "dep": "14:42:00"
-        },
-        {
-          "id": "st-george",
-          "sequence": 3,
-          "arr": "15:03:00",
-          "dep": "15:03:00"
-        },
-        {
-          "id": "bay-ridge",
-          "sequence": 4,
-          "arr": "15:13:00",
-          "dep": "15:13:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 5,
-          "arr": "15:29:00",
-          "dep": "15:29:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 6,
-          "arr": "15:33:00",
-          "dep": "15:33:00"
-        }
-      ]
-    },
-    {
-      "t": "3058",
-      "s": "4",
-      "r": "SG",
-      "stops": [
-        {
-          "id": "midtown-west-39th-st-pier-79",
-          "sequence": 1,
-          "arr": "15:15:00",
-          "dep": "15:15:00"
-        },
-        {
-          "id": "battery-park-city-vesey-st",
-          "sequence": 2,
-          "arr": "15:30:00",
-          "dep": "15:30:00"
-        },
-        {
-          "id": "st-george",
-          "sequence": 3,
-          "arr": "15:51:00",
-          "dep": "15:51:00"
-        },
-        {
-          "id": "bay-ridge",
-          "sequence": 4,
-          "arr": "16:01:00",
-          "dep": "16:01:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 5,
-          "arr": "16:17:00",
-          "dep": "16:17:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 6,
-          "arr": "16:21:00",
-          "dep": "16:21:00"
-        }
-      ]
-    },
-    {
-      "t": "3059",
-      "s": "4",
-      "r": "SG",
-      "stops": [
-        {
-          "id": "midtown-west-39th-st-pier-79",
-          "sequence": 1,
-          "arr": "16:03:00",
-          "dep": "16:03:00"
-        },
-        {
-          "id": "battery-park-city-vesey-st",
-          "sequence": 2,
-          "arr": "16:18:00",
-          "dep": "16:18:00"
-        },
-        {
-          "id": "st-george",
-          "sequence": 3,
-          "arr": "16:39:00",
-          "dep": "16:39:00"
-        },
-        {
-          "id": "bay-ridge",
-          "sequence": 4,
-          "arr": "16:49:00",
-          "dep": "16:49:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 5,
-          "arr": "17:05:00",
-          "dep": "17:05:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 6,
-          "arr": "17:09:00",
-          "dep": "17:09:00"
-        }
-      ]
-    },
-    {
-      "t": "3060",
-      "s": "4",
-      "r": "SG",
-      "stops": [
-        {
-          "id": "midtown-west-39th-st-pier-79",
-          "sequence": 1,
-          "arr": "16:51:00",
-          "dep": "16:51:00"
-        },
-        {
-          "id": "battery-park-city-vesey-st",
-          "sequence": 2,
-          "arr": "17:06:00",
-          "dep": "17:06:00"
-        },
-        {
-          "id": "st-george",
-          "sequence": 3,
-          "arr": "17:27:00",
-          "dep": "17:27:00"
-        },
-        {
-          "id": "bay-ridge",
-          "sequence": 4,
-          "arr": "17:37:00",
-          "dep": "17:37:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 5,
-          "arr": "17:53:00",
-          "dep": "17:53:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 6,
-          "arr": "17:57:00",
-          "dep": "17:57:00"
-        }
-      ]
-    },
-    {
-      "t": "3061",
-      "s": "4",
-      "r": "SG",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "10:04:00",
-          "dep": "10:04:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 2,
-          "arr": "10:11:00",
-          "dep": "10:11:00"
-        },
-        {
-          "id": "bay-ridge",
-          "sequence": 3,
-          "arr": "10:27:00",
-          "dep": "10:27:00"
-        },
-        {
-          "id": "st-george",
-          "sequence": 4,
-          "arr": "10:38:00",
-          "dep": "10:38:00"
-        },
-        {
-          "id": "battery-park-city-vesey-st",
-          "sequence": 5,
-          "arr": "10:58:00",
-          "dep": "10:58:00"
-        },
-        {
-          "id": "midtown-west-39th-st-pier-79",
-          "sequence": 6,
-          "arr": "11:09:00",
-          "dep": "11:09:00"
-        }
-      ]
-    },
-    {
-      "t": "3062",
-      "s": "4",
-      "r": "SG",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "10:52:00",
-          "dep": "10:52:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 2,
-          "arr": "10:59:00",
-          "dep": "10:59:00"
-        },
-        {
-          "id": "bay-ridge",
-          "sequence": 3,
-          "arr": "11:15:00",
-          "dep": "11:15:00"
-        },
-        {
-          "id": "st-george",
-          "sequence": 4,
-          "arr": "11:26:00",
-          "dep": "11:26:00"
-        },
-        {
-          "id": "battery-park-city-vesey-st",
-          "sequence": 5,
-          "arr": "11:46:00",
-          "dep": "11:46:00"
-        },
-        {
-          "id": "midtown-west-39th-st-pier-79",
-          "sequence": 6,
-          "arr": "11:57:00",
-          "dep": "11:57:00"
-        }
-      ]
-    },
-    {
-      "t": "3063",
-      "s": "4",
-      "r": "SG",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "11:40:00",
-          "dep": "11:40:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 2,
-          "arr": "11:47:00",
-          "dep": "11:47:00"
-        },
-        {
-          "id": "bay-ridge",
-          "sequence": 3,
-          "arr": "12:03:00",
-          "dep": "12:03:00"
-        },
-        {
-          "id": "st-george",
-          "sequence": 4,
-          "arr": "12:14:00",
-          "dep": "12:14:00"
-        },
-        {
-          "id": "battery-park-city-vesey-st",
-          "sequence": 5,
-          "arr": "12:34:00",
-          "dep": "12:34:00"
-        },
-        {
-          "id": "midtown-west-39th-st-pier-79",
-          "sequence": 6,
-          "arr": "12:45:00",
-          "dep": "12:45:00"
-        }
-      ]
-    },
-    {
-      "t": "3064",
-      "s": "4",
-      "r": "SG",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "12:28:00",
-          "dep": "12:28:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 2,
-          "arr": "12:35:00",
-          "dep": "12:35:00"
-        },
-        {
-          "id": "bay-ridge",
-          "sequence": 3,
-          "arr": "12:51:00",
-          "dep": "12:51:00"
-        },
-        {
-          "id": "st-george",
-          "sequence": 4,
-          "arr": "13:02:00",
-          "dep": "13:02:00"
-        },
-        {
-          "id": "battery-park-city-vesey-st",
-          "sequence": 5,
-          "arr": "13:22:00",
-          "dep": "13:22:00"
-        },
-        {
-          "id": "midtown-west-39th-st-pier-79",
-          "sequence": 6,
-          "arr": "13:33:00",
-          "dep": "13:33:00"
-        }
-      ]
-    },
-    {
-      "t": "3065",
-      "s": "4",
-      "r": "SG",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "13:16:00",
-          "dep": "13:16:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 2,
-          "arr": "13:23:00",
-          "dep": "13:23:00"
-        },
-        {
-          "id": "bay-ridge",
-          "sequence": 3,
-          "arr": "13:39:00",
-          "dep": "13:39:00"
-        },
-        {
-          "id": "st-george",
-          "sequence": 4,
-          "arr": "13:50:00",
-          "dep": "13:50:00"
-        },
-        {
-          "id": "battery-park-city-vesey-st",
-          "sequence": 5,
-          "arr": "14:10:00",
-          "dep": "14:10:00"
-        },
-        {
-          "id": "midtown-west-39th-st-pier-79",
-          "sequence": 6,
-          "arr": "14:21:00",
-          "dep": "14:21:00"
-        }
-      ]
-    },
-    {
-      "t": "3066",
-      "s": "4",
-      "r": "SG",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "14:04:00",
-          "dep": "14:04:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 2,
-          "arr": "14:11:00",
-          "dep": "14:11:00"
-        },
-        {
-          "id": "bay-ridge",
-          "sequence": 3,
-          "arr": "14:27:00",
-          "dep": "14:27:00"
-        },
-        {
-          "id": "st-george",
-          "sequence": 4,
-          "arr": "14:38:00",
-          "dep": "14:38:00"
-        },
-        {
-          "id": "battery-park-city-vesey-st",
-          "sequence": 5,
-          "arr": "14:58:00",
-          "dep": "14:58:00"
-        },
-        {
-          "id": "midtown-west-39th-st-pier-79",
-          "sequence": 6,
-          "arr": "15:09:00",
-          "dep": "15:09:00"
-        }
-      ]
-    },
-    {
-      "t": "3067",
-      "s": "4",
-      "r": "SG",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "14:52:00",
-          "dep": "14:52:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 2,
-          "arr": "14:59:00",
-          "dep": "14:59:00"
-        },
-        {
-          "id": "bay-ridge",
-          "sequence": 3,
-          "arr": "15:15:00",
-          "dep": "15:15:00"
-        },
-        {
-          "id": "st-george",
-          "sequence": 4,
-          "arr": "15:26:00",
-          "dep": "15:26:00"
-        },
-        {
-          "id": "battery-park-city-vesey-st",
-          "sequence": 5,
-          "arr": "15:46:00",
-          "dep": "15:46:00"
-        },
-        {
-          "id": "midtown-west-39th-st-pier-79",
-          "sequence": 6,
-          "arr": "15:57:00",
-          "dep": "15:57:00"
-        }
-      ]
-    },
-    {
-      "t": "3068",
-      "s": "4",
-      "r": "SG",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "15:40:00",
-          "dep": "15:40:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 2,
-          "arr": "15:47:00",
-          "dep": "15:47:00"
-        },
-        {
-          "id": "bay-ridge",
-          "sequence": 3,
-          "arr": "16:03:00",
-          "dep": "16:03:00"
-        },
-        {
-          "id": "st-george",
-          "sequence": 4,
-          "arr": "16:14:00",
-          "dep": "16:14:00"
-        },
-        {
-          "id": "battery-park-city-vesey-st",
-          "sequence": 5,
-          "arr": "16:34:00",
-          "dep": "16:34:00"
-        },
-        {
-          "id": "midtown-west-39th-st-pier-79",
-          "sequence": 6,
-          "arr": "16:45:00",
-          "dep": "16:45:00"
-        }
-      ]
-    },
-    {
-      "t": "3069",
-      "s": "4",
-      "r": "SG",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "16:28:00",
-          "dep": "16:28:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 2,
-          "arr": "16:35:00",
-          "dep": "16:35:00"
-        },
-        {
-          "id": "bay-ridge",
-          "sequence": 3,
-          "arr": "16:51:00",
-          "dep": "16:51:00"
-        },
-        {
-          "id": "st-george",
-          "sequence": 4,
-          "arr": "17:02:00",
-          "dep": "17:02:00"
-        },
-        {
-          "id": "battery-park-city-vesey-st",
-          "sequence": 5,
-          "arr": "17:22:00",
-          "dep": "17:22:00"
-        },
-        {
-          "id": "midtown-west-39th-st-pier-79",
-          "sequence": 6,
-          "arr": "17:33:00",
-          "dep": "17:33:00"
-        }
-      ]
-    },
-    {
-      "t": "3070",
-      "s": "4",
-      "r": "SG",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "17:16:00",
-          "dep": "17:16:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 2,
-          "arr": "17:23:00",
-          "dep": "17:23:00"
-        },
-        {
-          "id": "bay-ridge",
-          "sequence": 3,
-          "arr": "17:39:00",
-          "dep": "17:39:00"
-        },
-        {
-          "id": "st-george",
-          "sequence": 4,
-          "arr": "17:50:00",
-          "dep": "17:50:00"
-        },
-        {
-          "id": "battery-park-city-vesey-st",
-          "sequence": 5,
-          "arr": "18:10:00",
-          "dep": "18:10:00"
-        },
-        {
-          "id": "midtown-west-39th-st-pier-79",
-          "sequence": 6,
-          "arr": "18:21:00",
-          "dep": "18:21:00"
-        }
-      ]
-    },
-    {
-      "t": "3071",
-      "s": "4",
-      "r": "AS",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "10:23:00",
-          "dep": "10:23:00"
-        },
-        {
-          "id": "brooklyn-navy-yard",
-          "sequence": 2,
-          "arr": "10:35:00",
-          "dep": "10:35:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 3,
-          "arr": "10:51:00",
-          "dep": "10:51:00"
-        },
-        {
-          "id": "long-island-city",
-          "sequence": 4,
-          "arr": "10:58:00",
-          "dep": "10:58:00"
-        },
-        {
-          "id": "roosevelt-island",
-          "sequence": 5,
-          "arr": "11:05:00",
-          "dep": "11:05:00"
-        },
-        {
-          "id": "astoria",
-          "sequence": 6,
-          "arr": "11:13:00",
-          "dep": "11:13:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 7,
-          "arr": "11:17:00",
-          "dep": "11:17:00"
-        }
-      ]
-    },
-    {
-      "t": "3072",
-      "s": "4",
-      "r": "AS",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "11:23:00",
-          "dep": "11:23:00"
-        },
-        {
-          "id": "brooklyn-navy-yard",
-          "sequence": 2,
-          "arr": "11:35:00",
-          "dep": "11:35:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 3,
-          "arr": "11:51:00",
-          "dep": "11:51:00"
-        },
-        {
-          "id": "long-island-city",
-          "sequence": 4,
-          "arr": "11:58:00",
-          "dep": "11:58:00"
-        },
-        {
-          "id": "roosevelt-island",
-          "sequence": 5,
-          "arr": "12:05:00",
-          "dep": "12:05:00"
-        },
-        {
-          "id": "astoria",
-          "sequence": 6,
-          "arr": "12:13:00",
-          "dep": "12:13:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 7,
-          "arr": "12:17:00",
-          "dep": "12:17:00"
-        }
-      ]
-    },
-    {
-      "t": "3073",
-      "s": "4",
-      "r": "AS",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "12:23:00",
-          "dep": "12:23:00"
-        },
-        {
-          "id": "brooklyn-navy-yard",
-          "sequence": 2,
-          "arr": "12:35:00",
-          "dep": "12:35:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 3,
-          "arr": "12:51:00",
-          "dep": "12:51:00"
-        },
-        {
-          "id": "long-island-city",
-          "sequence": 4,
-          "arr": "12:58:00",
-          "dep": "12:58:00"
-        },
-        {
-          "id": "roosevelt-island",
-          "sequence": 5,
-          "arr": "13:05:00",
-          "dep": "13:05:00"
-        },
-        {
-          "id": "astoria",
-          "sequence": 6,
-          "arr": "13:13:00",
-          "dep": "13:13:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 7,
-          "arr": "13:17:00",
-          "dep": "13:17:00"
-        }
-      ]
-    },
-    {
-      "t": "3074",
-      "s": "4",
-      "r": "AS",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "13:23:00",
-          "dep": "13:23:00"
-        },
-        {
-          "id": "brooklyn-navy-yard",
-          "sequence": 2,
-          "arr": "13:35:00",
-          "dep": "13:35:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 3,
-          "arr": "13:51:00",
-          "dep": "13:51:00"
-        },
-        {
-          "id": "long-island-city",
-          "sequence": 4,
-          "arr": "13:58:00",
-          "dep": "13:58:00"
-        },
-        {
-          "id": "roosevelt-island",
-          "sequence": 5,
-          "arr": "14:05:00",
-          "dep": "14:05:00"
-        },
-        {
-          "id": "astoria",
-          "sequence": 6,
-          "arr": "14:13:00",
-          "dep": "14:13:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 7,
-          "arr": "14:17:00",
-          "dep": "14:17:00"
-        }
-      ]
-    },
-    {
-      "t": "3075",
-      "s": "4",
-      "r": "AS",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "14:23:00",
-          "dep": "14:23:00"
-        },
-        {
-          "id": "brooklyn-navy-yard",
-          "sequence": 2,
-          "arr": "14:35:00",
-          "dep": "14:35:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 3,
-          "arr": "14:51:00",
-          "dep": "14:51:00"
-        },
-        {
-          "id": "long-island-city",
-          "sequence": 4,
-          "arr": "14:58:00",
-          "dep": "14:58:00"
-        },
-        {
-          "id": "roosevelt-island",
-          "sequence": 5,
-          "arr": "15:05:00",
-          "dep": "15:05:00"
-        },
-        {
-          "id": "astoria",
-          "sequence": 6,
-          "arr": "15:13:00",
-          "dep": "15:13:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 7,
-          "arr": "15:17:00",
-          "dep": "15:17:00"
-        }
-      ]
-    },
-    {
-      "t": "3076",
-      "s": "4",
-      "r": "AS",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "15:23:00",
-          "dep": "15:23:00"
-        },
-        {
-          "id": "brooklyn-navy-yard",
-          "sequence": 2,
-          "arr": "15:35:00",
-          "dep": "15:35:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 3,
-          "arr": "15:51:00",
-          "dep": "15:51:00"
-        },
-        {
-          "id": "long-island-city",
-          "sequence": 4,
-          "arr": "15:58:00",
-          "dep": "15:58:00"
-        },
-        {
-          "id": "roosevelt-island",
-          "sequence": 5,
-          "arr": "16:05:00",
-          "dep": "16:05:00"
-        },
-        {
-          "id": "astoria",
-          "sequence": 6,
-          "arr": "16:13:00",
-          "dep": "16:13:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 7,
-          "arr": "16:17:00",
-          "dep": "16:17:00"
-        }
-      ]
-    },
-    {
-      "t": "3077",
-      "s": "4",
-      "r": "AS",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "16:23:00",
-          "dep": "16:23:00"
-        },
-        {
-          "id": "brooklyn-navy-yard",
-          "sequence": 2,
-          "arr": "16:35:00",
-          "dep": "16:35:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 3,
-          "arr": "16:51:00",
-          "dep": "16:51:00"
-        },
-        {
-          "id": "long-island-city",
-          "sequence": 4,
-          "arr": "16:58:00",
-          "dep": "16:58:00"
-        },
-        {
-          "id": "roosevelt-island",
-          "sequence": 5,
-          "arr": "17:05:00",
-          "dep": "17:05:00"
-        },
-        {
-          "id": "astoria",
-          "sequence": 6,
-          "arr": "17:13:00",
-          "dep": "17:13:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 7,
-          "arr": "17:17:00",
-          "dep": "17:17:00"
-        }
-      ]
-    },
-    {
-      "t": "3078",
-      "s": "4",
-      "r": "AS",
-      "stops": [
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 1,
-          "arr": "17:23:00",
-          "dep": "17:23:00"
-        },
-        {
-          "id": "brooklyn-navy-yard",
-          "sequence": 2,
-          "arr": "17:35:00",
-          "dep": "17:35:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 3,
-          "arr": "17:51:00",
-          "dep": "17:51:00"
-        },
-        {
-          "id": "long-island-city",
-          "sequence": 4,
-          "arr": "17:58:00",
-          "dep": "17:58:00"
-        },
-        {
-          "id": "roosevelt-island",
-          "sequence": 5,
-          "arr": "18:05:00",
-          "dep": "18:05:00"
-        },
-        {
-          "id": "astoria",
-          "sequence": 6,
-          "arr": "18:13:00",
-          "dep": "18:13:00"
-        },
-        {
-          "id": "east-90th-st",
-          "sequence": 7,
-          "arr": "18:17:00",
-          "dep": "18:17:00"
-        }
-      ]
-    },
-    {
-      "t": "3079",
-      "s": "4",
-      "r": "AS",
-      "stops": [
-        {
-          "id": "east-90th-st",
-          "sequence": 1,
-          "arr": "11:22:00",
-          "dep": "11:22:00"
-        },
-        {
-          "id": "astoria",
-          "sequence": 2,
-          "arr": "11:28:00",
-          "dep": "11:28:00"
-        },
-        {
-          "id": "roosevelt-island",
-          "sequence": 3,
-          "arr": "11:36:00",
-          "dep": "11:36:00"
-        },
-        {
-          "id": "long-island-city",
-          "sequence": 4,
-          "arr": "11:41:00",
-          "dep": "11:41:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 5,
-          "arr": "11:48:00",
-          "dep": "11:48:00"
-        },
-        {
-          "id": "brooklyn-navy-yard",
-          "sequence": 6,
-          "arr": "12:02:00",
-          "dep": "12:02:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 7,
-          "arr": "12:12:00",
-          "dep": "12:12:00"
-        }
-      ]
-    },
-    {
-      "t": "3080",
-      "s": "4",
-      "r": "AS",
-      "stops": [
-        {
-          "id": "east-90th-st",
-          "sequence": 1,
-          "arr": "12:22:00",
-          "dep": "12:22:00"
-        },
-        {
-          "id": "astoria",
-          "sequence": 2,
-          "arr": "12:28:00",
-          "dep": "12:28:00"
-        },
-        {
-          "id": "roosevelt-island",
-          "sequence": 3,
-          "arr": "12:36:00",
-          "dep": "12:36:00"
-        },
-        {
-          "id": "long-island-city",
-          "sequence": 4,
-          "arr": "12:41:00",
-          "dep": "12:41:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 5,
-          "arr": "12:48:00",
-          "dep": "12:48:00"
-        },
-        {
-          "id": "brooklyn-navy-yard",
-          "sequence": 6,
-          "arr": "13:02:00",
-          "dep": "13:02:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 7,
-          "arr": "13:12:00",
-          "dep": "13:12:00"
-        }
-      ]
-    },
-    {
-      "t": "3081",
-      "s": "4",
-      "r": "AS",
-      "stops": [
-        {
-          "id": "east-90th-st",
-          "sequence": 1,
-          "arr": "13:22:00",
-          "dep": "13:22:00"
-        },
-        {
-          "id": "astoria",
-          "sequence": 2,
-          "arr": "13:28:00",
-          "dep": "13:28:00"
-        },
-        {
-          "id": "roosevelt-island",
-          "sequence": 3,
-          "arr": "13:36:00",
-          "dep": "13:36:00"
-        },
-        {
-          "id": "long-island-city",
-          "sequence": 4,
-          "arr": "13:41:00",
-          "dep": "13:41:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 5,
-          "arr": "13:48:00",
-          "dep": "13:48:00"
-        },
-        {
-          "id": "brooklyn-navy-yard",
-          "sequence": 6,
-          "arr": "14:02:00",
-          "dep": "14:02:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 7,
-          "arr": "14:12:00",
-          "dep": "14:12:00"
-        }
-      ]
-    },
-    {
-      "t": "3082",
-      "s": "4",
-      "r": "AS",
-      "stops": [
-        {
-          "id": "east-90th-st",
-          "sequence": 1,
-          "arr": "14:22:00",
-          "dep": "14:22:00"
-        },
-        {
-          "id": "astoria",
-          "sequence": 2,
-          "arr": "14:28:00",
-          "dep": "14:28:00"
-        },
-        {
-          "id": "roosevelt-island",
-          "sequence": 3,
-          "arr": "14:36:00",
-          "dep": "14:36:00"
-        },
-        {
-          "id": "long-island-city",
-          "sequence": 4,
-          "arr": "14:41:00",
-          "dep": "14:41:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 5,
-          "arr": "14:48:00",
-          "dep": "14:48:00"
-        },
-        {
-          "id": "brooklyn-navy-yard",
-          "sequence": 6,
-          "arr": "15:02:00",
-          "dep": "15:02:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 7,
-          "arr": "15:12:00",
-          "dep": "15:12:00"
-        }
-      ]
-    },
-    {
-      "t": "3083",
-      "s": "4",
-      "r": "AS",
-      "stops": [
-        {
-          "id": "east-90th-st",
-          "sequence": 1,
-          "arr": "15:22:00",
-          "dep": "15:22:00"
-        },
-        {
-          "id": "astoria",
-          "sequence": 2,
-          "arr": "15:28:00",
-          "dep": "15:28:00"
-        },
-        {
-          "id": "roosevelt-island",
-          "sequence": 3,
-          "arr": "15:36:00",
-          "dep": "15:36:00"
-        },
-        {
-          "id": "long-island-city",
-          "sequence": 4,
-          "arr": "15:41:00",
-          "dep": "15:41:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 5,
-          "arr": "15:48:00",
-          "dep": "15:48:00"
-        },
-        {
-          "id": "brooklyn-navy-yard",
-          "sequence": 6,
-          "arr": "16:02:00",
-          "dep": "16:02:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 7,
-          "arr": "16:12:00",
-          "dep": "16:12:00"
-        }
-      ]
-    },
-    {
-      "t": "3084",
-      "s": "4",
-      "r": "AS",
-      "stops": [
-        {
-          "id": "east-90th-st",
-          "sequence": 1,
-          "arr": "16:22:00",
-          "dep": "16:22:00"
-        },
-        {
-          "id": "astoria",
-          "sequence": 2,
-          "arr": "16:28:00",
-          "dep": "16:28:00"
-        },
-        {
-          "id": "roosevelt-island",
-          "sequence": 3,
-          "arr": "16:36:00",
-          "dep": "16:36:00"
-        },
-        {
-          "id": "long-island-city",
-          "sequence": 4,
-          "arr": "16:41:00",
-          "dep": "16:41:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 5,
-          "arr": "16:48:00",
-          "dep": "16:48:00"
-        },
-        {
-          "id": "brooklyn-navy-yard",
-          "sequence": 6,
-          "arr": "17:02:00",
-          "dep": "17:02:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 7,
-          "arr": "17:12:00",
-          "dep": "17:12:00"
-        }
-      ]
-    },
-    {
-      "t": "3085",
-      "s": "4",
-      "r": "AS",
-      "stops": [
-        {
-          "id": "east-90th-st",
-          "sequence": 1,
-          "arr": "17:22:00",
-          "dep": "17:22:00"
-        },
-        {
-          "id": "astoria",
-          "sequence": 2,
-          "arr": "17:28:00",
-          "dep": "17:28:00"
-        },
-        {
-          "id": "roosevelt-island",
-          "sequence": 3,
-          "arr": "17:36:00",
-          "dep": "17:36:00"
-        },
-        {
-          "id": "long-island-city",
-          "sequence": 4,
-          "arr": "17:41:00",
-          "dep": "17:41:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 5,
-          "arr": "17:48:00",
-          "dep": "17:48:00"
-        },
-        {
-          "id": "brooklyn-navy-yard",
-          "sequence": 6,
-          "arr": "18:02:00",
-          "dep": "18:02:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 7,
-          "arr": "18:12:00",
-          "dep": "18:12:00"
-        }
-      ]
-    },
-    {
-      "t": "3086",
-      "s": "4",
-      "r": "SB",
-      "stops": [
-        {
-          "id": "east-34th-street",
-          "sequence": 1,
-          "arr": "09:57:00",
-          "dep": "09:57:00"
-        },
-        {
-          "id": "corlears-hook",
-          "sequence": 2,
-          "arr": "10:09:00",
-          "dep": "10:09:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 3,
-          "arr": "10:17:00",
-          "dep": "10:17:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 4,
-          "arr": "10:24:00",
-          "dep": "10:24:00"
-        },
-        {
-          "id": "red-hook-atlantic-basin",
-          "sequence": 5,
-          "arr": "10:31:00",
-          "dep": "10:31:00"
-        },
-        {
-          "id": "governors-island",
-          "sequence": 6,
-          "arr": "10:36:00",
-          "dep": "10:36:00"
-        }
-      ]
-    },
-    {
-      "t": "3087",
-      "s": "4",
-      "r": "SB",
-      "stops": [
-        {
-          "id": "east-34th-street",
-          "sequence": 1,
-          "arr": "10:43:00",
-          "dep": "10:43:00"
-        },
-        {
-          "id": "corlears-hook",
-          "sequence": 2,
-          "arr": "10:55:00",
-          "dep": "10:55:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 3,
-          "arr": "11:04:00",
-          "dep": "11:04:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 4,
-          "arr": "11:11:00",
-          "dep": "11:11:00"
-        },
-        {
-          "id": "red-hook-atlantic-basin",
-          "sequence": 5,
-          "arr": "11:18:00",
-          "dep": "11:18:00"
-        },
-        {
-          "id": "governors-island",
-          "sequence": 6,
-          "arr": "11:23:00",
-          "dep": "11:23:00"
-        }
-      ]
-    },
-    {
-      "t": "3088",
-      "s": "4",
-      "r": "SB",
-      "stops": [
-        {
-          "id": "east-34th-street",
-          "sequence": 1,
-          "arr": "11:29:00",
-          "dep": "11:29:00"
-        },
-        {
-          "id": "corlears-hook",
-          "sequence": 2,
-          "arr": "11:41:00",
-          "dep": "11:41:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 3,
-          "arr": "11:50:00",
-          "dep": "11:50:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 4,
-          "arr": "11:57:00",
-          "dep": "11:57:00"
-        },
-        {
-          "id": "red-hook-atlantic-basin",
-          "sequence": 5,
-          "arr": "12:04:00",
-          "dep": "12:04:00"
-        },
-        {
-          "id": "governors-island",
-          "sequence": 6,
-          "arr": "12:09:00",
-          "dep": "12:09:00"
-        }
-      ]
-    },
-    {
-      "t": "3089",
-      "s": "4",
-      "r": "SB",
-      "stops": [
-        {
-          "id": "east-34th-street",
-          "sequence": 1,
-          "arr": "12:15:00",
-          "dep": "12:15:00"
-        },
-        {
-          "id": "corlears-hook",
-          "sequence": 2,
-          "arr": "12:27:00",
-          "dep": "12:27:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 3,
-          "arr": "12:36:00",
-          "dep": "12:36:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 4,
-          "arr": "12:43:00",
-          "dep": "12:43:00"
-        },
-        {
-          "id": "red-hook-atlantic-basin",
-          "sequence": 5,
-          "arr": "12:50:00",
-          "dep": "12:50:00"
-        },
-        {
-          "id": "governors-island",
-          "sequence": 6,
-          "arr": "12:55:00",
-          "dep": "12:55:00"
-        }
-      ]
-    },
-    {
-      "t": "3090",
-      "s": "4",
-      "r": "SB",
-      "stops": [
-        {
-          "id": "east-34th-street",
-          "sequence": 1,
-          "arr": "13:01:00",
-          "dep": "13:01:00"
-        },
-        {
-          "id": "corlears-hook",
-          "sequence": 2,
-          "arr": "13:13:00",
-          "dep": "13:13:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 3,
-          "arr": "13:22:00",
-          "dep": "13:22:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 4,
-          "arr": "13:29:00",
-          "dep": "13:29:00"
-        },
-        {
-          "id": "red-hook-atlantic-basin",
-          "sequence": 5,
-          "arr": "13:36:00",
-          "dep": "13:36:00"
-        },
-        {
-          "id": "governors-island",
-          "sequence": 6,
-          "arr": "13:41:00",
-          "dep": "13:41:00"
-        }
-      ]
-    },
-    {
-      "t": "3091",
-      "s": "4",
-      "r": "SB",
-      "stops": [
-        {
-          "id": "east-34th-street",
-          "sequence": 1,
-          "arr": "13:47:00",
-          "dep": "13:47:00"
-        },
-        {
-          "id": "corlears-hook",
-          "sequence": 2,
-          "arr": "13:59:00",
-          "dep": "13:59:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 3,
-          "arr": "14:08:00",
-          "dep": "14:08:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 4,
-          "arr": "14:15:00",
-          "dep": "14:15:00"
-        },
-        {
-          "id": "red-hook-atlantic-basin",
-          "sequence": 5,
-          "arr": "14:22:00",
-          "dep": "14:22:00"
-        },
-        {
-          "id": "governors-island",
-          "sequence": 6,
-          "arr": "14:27:00",
-          "dep": "14:27:00"
-        }
-      ]
-    },
-    {
-      "t": "3092",
-      "s": "4",
-      "r": "SB",
-      "stops": [
-        {
-          "id": "east-34th-street",
-          "sequence": 1,
-          "arr": "14:33:00",
-          "dep": "14:33:00"
-        },
-        {
-          "id": "corlears-hook",
-          "sequence": 2,
-          "arr": "14:45:00",
-          "dep": "14:45:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 3,
-          "arr": "14:54:00",
-          "dep": "14:54:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 4,
-          "arr": "15:01:00",
-          "dep": "15:01:00"
-        },
-        {
-          "id": "red-hook-atlantic-basin",
-          "sequence": 5,
-          "arr": "15:08:00",
-          "dep": "15:08:00"
-        },
-        {
-          "id": "governors-island",
-          "sequence": 6,
-          "arr": "15:13:00",
-          "dep": "15:13:00"
-        }
-      ]
-    },
-    {
-      "t": "3093",
-      "s": "4",
-      "r": "SB",
-      "stops": [
-        {
-          "id": "east-34th-street",
-          "sequence": 1,
-          "arr": "15:19:00",
-          "dep": "15:19:00"
-        },
-        {
-          "id": "corlears-hook",
-          "sequence": 2,
-          "arr": "15:31:00",
-          "dep": "15:31:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 3,
-          "arr": "15:40:00",
-          "dep": "15:40:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 4,
-          "arr": "15:47:00",
-          "dep": "15:47:00"
-        },
-        {
-          "id": "red-hook-atlantic-basin",
-          "sequence": 5,
-          "arr": "15:54:00",
-          "dep": "15:54:00"
-        },
-        {
-          "id": "governors-island",
-          "sequence": 6,
-          "arr": "15:59:00",
-          "dep": "15:59:00"
-        }
-      ]
-    },
-    {
-      "t": "3094",
-      "s": "4",
-      "r": "SB",
-      "stops": [
-        {
-          "id": "east-34th-street",
-          "sequence": 1,
-          "arr": "16:05:00",
-          "dep": "16:05:00"
-        },
-        {
-          "id": "corlears-hook",
-          "sequence": 2,
-          "arr": "16:17:00",
-          "dep": "16:17:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 3,
-          "arr": "16:26:00",
-          "dep": "16:26:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 4,
-          "arr": "16:33:00",
-          "dep": "16:33:00"
-        },
-        {
-          "id": "red-hook-atlantic-basin",
-          "sequence": 5,
-          "arr": "16:40:00",
-          "dep": "16:40:00"
-        },
-        {
-          "id": "governors-island",
-          "sequence": 6,
-          "arr": "16:45:00",
-          "dep": "16:45:00"
-        }
-      ]
-    },
-    {
-      "t": "3095",
-      "s": "4",
-      "r": "SB",
-      "stops": [
-        {
-          "id": "east-34th-street",
-          "sequence": 1,
-          "arr": "16:51:00",
-          "dep": "16:51:00"
-        },
-        {
-          "id": "corlears-hook",
-          "sequence": 2,
-          "arr": "17:03:00",
-          "dep": "17:03:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 3,
-          "arr": "17:12:00",
-          "dep": "17:12:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 4,
-          "arr": "17:19:00",
-          "dep": "17:19:00"
-        },
-        {
-          "id": "red-hook-atlantic-basin",
-          "sequence": 5,
-          "arr": "17:26:00",
-          "dep": "17:26:00"
-        },
-        {
-          "id": "governors-island",
-          "sequence": 6,
-          "arr": "17:31:00",
-          "dep": "17:31:00"
-        }
-      ]
-    },
-    {
-      "t": "3096",
-      "s": "4",
-      "r": "SB",
-      "stops": [
-        {
-          "id": "east-34th-street",
-          "sequence": 1,
-          "arr": "17:37:00",
-          "dep": "17:37:00"
-        },
-        {
-          "id": "corlears-hook",
-          "sequence": 2,
-          "arr": "17:49:00",
-          "dep": "17:49:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 3,
-          "arr": "17:58:00",
-          "dep": "17:58:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 4,
-          "arr": "18:05:00",
-          "dep": "18:05:00"
-        },
-        {
-          "id": "red-hook-atlantic-basin",
-          "sequence": 5,
-          "arr": "18:09:00",
-          "dep": "18:09:00"
-        }
-      ]
-    },
-    {
-      "t": "3097",
-      "s": "4",
-      "r": "SB",
-      "stops": [
-        {
-          "id": "governors-island",
-          "sequence": 1,
-          "arr": "10:41:00",
-          "dep": "10:41:00"
-        },
-        {
-          "id": "red-hook-atlantic-basin",
-          "sequence": 2,
-          "arr": "10:49:00",
-          "dep": "10:49:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 3,
-          "arr": "10:56:00",
-          "dep": "10:56:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 4,
-          "arr": "11:04:00",
-          "dep": "11:04:00"
-        },
-        {
-          "id": "corlears-hook",
-          "sequence": 5,
-          "arr": "11:11:00",
-          "dep": "11:11:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 6,
-          "arr": "11:20:00",
-          "dep": "11:20:00"
-        }
-      ]
-    },
-    {
-      "t": "3098",
-      "s": "4",
-      "r": "SB",
-      "stops": [
-        {
-          "id": "governors-island",
-          "sequence": 1,
-          "arr": "11:28:00",
-          "dep": "11:28:00"
-        },
-        {
-          "id": "red-hook-atlantic-basin",
-          "sequence": 2,
-          "arr": "11:36:00",
-          "dep": "11:36:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 3,
-          "arr": "11:43:00",
-          "dep": "11:43:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 4,
-          "arr": "11:51:00",
-          "dep": "11:51:00"
-        },
-        {
-          "id": "corlears-hook",
-          "sequence": 5,
-          "arr": "11:58:00",
-          "dep": "11:58:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 6,
-          "arr": "12:07:00",
-          "dep": "12:07:00"
-        }
-      ]
-    },
-    {
-      "t": "3099",
-      "s": "4",
-      "r": "SB",
-      "stops": [
-        {
-          "id": "governors-island",
-          "sequence": 1,
-          "arr": "12:14:00",
-          "dep": "12:14:00"
-        },
-        {
-          "id": "red-hook-atlantic-basin",
-          "sequence": 2,
-          "arr": "12:22:00",
-          "dep": "12:22:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 3,
-          "arr": "12:29:00",
-          "dep": "12:29:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 4,
-          "arr": "12:37:00",
-          "dep": "12:37:00"
-        },
-        {
-          "id": "corlears-hook",
-          "sequence": 5,
-          "arr": "12:44:00",
-          "dep": "12:44:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 6,
-          "arr": "12:53:00",
-          "dep": "12:53:00"
-        }
-      ]
-    },
-    {
-      "t": "3100",
-      "s": "4",
-      "r": "SB",
-      "stops": [
-        {
-          "id": "governors-island",
-          "sequence": 1,
-          "arr": "13:00:00",
-          "dep": "13:00:00"
-        },
-        {
-          "id": "red-hook-atlantic-basin",
-          "sequence": 2,
-          "arr": "13:08:00",
-          "dep": "13:08:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 3,
-          "arr": "13:15:00",
-          "dep": "13:15:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 4,
-          "arr": "13:23:00",
-          "dep": "13:23:00"
-        },
-        {
-          "id": "corlears-hook",
-          "sequence": 5,
-          "arr": "13:30:00",
-          "dep": "13:30:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 6,
-          "arr": "13:39:00",
-          "dep": "13:39:00"
-        }
-      ]
-    },
-    {
-      "t": "3101",
-      "s": "4",
-      "r": "SB",
-      "stops": [
-        {
-          "id": "governors-island",
-          "sequence": 1,
-          "arr": "13:46:00",
-          "dep": "13:46:00"
-        },
-        {
-          "id": "red-hook-atlantic-basin",
-          "sequence": 2,
-          "arr": "13:54:00",
-          "dep": "13:54:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 3,
-          "arr": "14:01:00",
-          "dep": "14:01:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 4,
-          "arr": "14:09:00",
-          "dep": "14:09:00"
-        },
-        {
-          "id": "corlears-hook",
-          "sequence": 5,
-          "arr": "14:16:00",
-          "dep": "14:16:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 6,
-          "arr": "14:25:00",
-          "dep": "14:25:00"
-        }
-      ]
-    },
-    {
-      "t": "3102",
-      "s": "4",
-      "r": "SB",
-      "stops": [
-        {
-          "id": "governors-island",
-          "sequence": 1,
-          "arr": "14:32:00",
-          "dep": "14:32:00"
-        },
-        {
-          "id": "red-hook-atlantic-basin",
-          "sequence": 2,
-          "arr": "14:40:00",
-          "dep": "14:40:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 3,
-          "arr": "14:47:00",
-          "dep": "14:47:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 4,
-          "arr": "14:55:00",
-          "dep": "14:55:00"
-        },
-        {
-          "id": "corlears-hook",
-          "sequence": 5,
-          "arr": "15:02:00",
-          "dep": "15:02:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 6,
-          "arr": "15:11:00",
-          "dep": "15:11:00"
-        }
-      ]
-    },
-    {
-      "t": "3103",
-      "s": "4",
-      "r": "SB",
-      "stops": [
-        {
-          "id": "governors-island",
-          "sequence": 1,
-          "arr": "15:18:00",
-          "dep": "15:18:00"
-        },
-        {
-          "id": "red-hook-atlantic-basin",
-          "sequence": 2,
-          "arr": "15:26:00",
-          "dep": "15:26:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 3,
-          "arr": "15:33:00",
-          "dep": "15:33:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 4,
-          "arr": "15:41:00",
-          "dep": "15:41:00"
-        },
-        {
-          "id": "corlears-hook",
-          "sequence": 5,
-          "arr": "15:48:00",
-          "dep": "15:48:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 6,
-          "arr": "15:57:00",
-          "dep": "15:57:00"
-        }
-      ]
-    },
-    {
-      "t": "3104",
-      "s": "4",
-      "r": "SB",
-      "stops": [
-        {
-          "id": "governors-island",
-          "sequence": 1,
-          "arr": "16:04:00",
-          "dep": "16:04:00"
-        },
-        {
-          "id": "red-hook-atlantic-basin",
-          "sequence": 2,
-          "arr": "16:12:00",
-          "dep": "16:12:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 3,
-          "arr": "16:19:00",
-          "dep": "16:19:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 4,
-          "arr": "16:27:00",
-          "dep": "16:27:00"
-        },
-        {
-          "id": "corlears-hook",
-          "sequence": 5,
-          "arr": "16:34:00",
-          "dep": "16:34:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 6,
-          "arr": "16:43:00",
-          "dep": "16:43:00"
-        }
-      ]
-    },
-    {
-      "t": "3105",
-      "s": "4",
-      "r": "SB",
-      "stops": [
-        {
-          "id": "governors-island",
-          "sequence": 1,
-          "arr": "16:50:00",
-          "dep": "16:50:00"
-        },
-        {
-          "id": "red-hook-atlantic-basin",
-          "sequence": 2,
-          "arr": "16:58:00",
-          "dep": "16:58:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 3,
-          "arr": "17:05:00",
-          "dep": "17:05:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 4,
-          "arr": "17:13:00",
-          "dep": "17:13:00"
-        },
-        {
-          "id": "corlears-hook",
-          "sequence": 5,
-          "arr": "17:20:00",
-          "dep": "17:20:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 6,
-          "arr": "17:29:00",
-          "dep": "17:29:00"
-        }
-      ]
-    },
-    {
-      "t": "3106",
-      "s": "4",
-      "r": "SB",
-      "stops": [
-        {
-          "id": "governors-island",
-          "sequence": 1,
-          "arr": "17:36:00",
-          "dep": "17:36:00"
-        },
-        {
-          "id": "red-hook-atlantic-basin",
-          "sequence": 2,
-          "arr": "17:44:00",
-          "dep": "17:44:00"
-        },
-        {
-          "id": "atlantic-ave-bbp-pier-6",
-          "sequence": 3,
-          "arr": "17:51:00",
-          "dep": "17:51:00"
-        },
-        {
-          "id": "wall-st-pier-11",
-          "sequence": 4,
-          "arr": "17:59:00",
-          "dep": "17:59:00"
-        },
-        {
-          "id": "corlears-hook",
-          "sequence": 5,
-          "arr": "18:06:00",
-          "dep": "18:06:00"
-        },
-        {
-          "id": "east-34th-street",
-          "sequence": 6,
-          "arr": "18:15:00",
-          "dep": "18:15:00"
-        }
-      ]
-    },
     {
       "t": "3107",
       "s": "2",
@@ -12519,7 +8362,7 @@
     },
     {
       "t": "3524",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -12562,7 +8405,7 @@
     },
     {
       "t": "3525",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -12605,7 +8448,7 @@
     },
     {
       "t": "3526",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -12648,7 +8491,7 @@
     },
     {
       "t": "3527",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -12691,7 +8534,7 @@
     },
     {
       "t": "3528",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -12734,7 +8577,7 @@
     },
     {
       "t": "3529",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -12777,7 +8620,7 @@
     },
     {
       "t": "3530",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -12820,7 +8663,7 @@
     },
     {
       "t": "3531",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -12863,7 +8706,7 @@
     },
     {
       "t": "3532",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -12906,7 +8749,7 @@
     },
     {
       "t": "3533",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -12949,7 +8792,7 @@
     },
     {
       "t": "3534",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -12992,7 +8835,7 @@
     },
     {
       "t": "3535",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -13035,7 +8878,7 @@
     },
     {
       "t": "3536",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -13078,7 +8921,7 @@
     },
     {
       "t": "3537",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -13121,7 +8964,7 @@
     },
     {
       "t": "3538",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -13817,7 +9660,7 @@
     },
     {
       "t": "3556",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -13866,7 +9709,7 @@
     },
     {
       "t": "3557",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -13915,7 +9758,7 @@
     },
     {
       "t": "3558",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -13964,7 +9807,7 @@
     },
     {
       "t": "3559",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -14013,7 +9856,7 @@
     },
     {
       "t": "3560",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -14062,7 +9905,7 @@
     },
     {
       "t": "3561",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -14111,7 +9954,7 @@
     },
     {
       "t": "3562",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -14160,7 +10003,7 @@
     },
     {
       "t": "3563",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -14209,7 +10052,7 @@
     },
     {
       "t": "3564",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -14258,7 +10101,7 @@
     },
     {
       "t": "3565",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -14307,7 +10150,7 @@
     },
     {
       "t": "3566",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -14356,7 +10199,7 @@
     },
     {
       "t": "3567",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -14405,7 +10248,7 @@
     },
     {
       "t": "3568",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -14454,7 +10297,7 @@
     },
     {
       "t": "3569",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -14503,7 +10346,7 @@
     },
     {
       "t": "3570",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -14552,7 +10395,7 @@
     },
     {
       "t": "3571",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -14601,7 +10444,7 @@
     },
     {
       "t": "3572",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -14650,7 +10493,7 @@
     },
     {
       "t": "3573",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -14699,7 +10542,7 @@
     },
     {
       "t": "3574",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -14748,7 +10591,7 @@
     },
     {
       "t": "3575",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -14797,7 +10640,7 @@
     },
     {
       "t": "3576",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -14846,7 +10689,7 @@
     },
     {
       "t": "3577",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -14895,7 +10738,7 @@
     },
     {
       "t": "3578",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -14944,7 +10787,7 @@
     },
     {
       "t": "3579",
-      "s": "5",
+      "s": "4",
       "r": "ER",
       "stops": [
         {
@@ -17054,7 +12897,7 @@
     },
     {
       "t": "3619",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -17109,7 +12952,7 @@
     },
     {
       "t": "3620",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -17164,7 +13007,7 @@
     },
     {
       "t": "3621",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -17219,7 +13062,7 @@
     },
     {
       "t": "3622",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -17274,7 +13117,7 @@
     },
     {
       "t": "3623",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -17329,7 +13172,7 @@
     },
     {
       "t": "3624",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -17384,7 +13227,7 @@
     },
     {
       "t": "3625",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -17439,7 +13282,7 @@
     },
     {
       "t": "3626",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -17494,7 +13337,7 @@
     },
     {
       "t": "3627",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -17549,7 +13392,7 @@
     },
     {
       "t": "3628",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -17604,7 +13447,7 @@
     },
     {
       "t": "3629",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -17629,7 +13472,7 @@
     },
     {
       "t": "3630",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -17684,7 +13527,7 @@
     },
     {
       "t": "3631",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -17739,7 +13582,7 @@
     },
     {
       "t": "3632",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -17794,7 +13637,7 @@
     },
     {
       "t": "3633",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -17849,7 +13692,7 @@
     },
     {
       "t": "3634",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -17904,7 +13747,7 @@
     },
     {
       "t": "3635",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -17959,7 +13802,7 @@
     },
     {
       "t": "3636",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -18014,7 +13857,7 @@
     },
     {
       "t": "3637",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -18069,7 +13912,7 @@
     },
     {
       "t": "3638",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -18124,7 +13967,7 @@
     },
     {
       "t": "3639",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -18179,7 +14022,7 @@
     },
     {
       "t": "3640",
-      "s": "6",
+      "s": "5",
       "r": "RS",
       "stops": [
         {
@@ -20041,7 +15884,7 @@
     },
     {
       "t": "3684",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20084,7 +15927,7 @@
     },
     {
       "t": "3685",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20127,7 +15970,7 @@
     },
     {
       "t": "3686",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20170,7 +16013,7 @@
     },
     {
       "t": "3687",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20213,7 +16056,7 @@
     },
     {
       "t": "3688",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20256,7 +16099,7 @@
     },
     {
       "t": "3689",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20299,7 +16142,7 @@
     },
     {
       "t": "3690",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20342,7 +16185,7 @@
     },
     {
       "t": "3691",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20385,7 +16228,7 @@
     },
     {
       "t": "3692",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20428,7 +16271,7 @@
     },
     {
       "t": "3693",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20471,7 +16314,7 @@
     },
     {
       "t": "3694",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20514,7 +16357,7 @@
     },
     {
       "t": "3695",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20557,7 +16400,7 @@
     },
     {
       "t": "3696",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20600,7 +16443,7 @@
     },
     {
       "t": "3697",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20643,7 +16486,7 @@
     },
     {
       "t": "3698",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20686,7 +16529,7 @@
     },
     {
       "t": "3699",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20729,7 +16572,7 @@
     },
     {
       "t": "3700",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20772,7 +16615,7 @@
     },
     {
       "t": "3701",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20815,7 +16658,7 @@
     },
     {
       "t": "3702",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20858,7 +16701,7 @@
     },
     {
       "t": "3703",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20901,7 +16744,7 @@
     },
     {
       "t": "3704",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20944,7 +16787,7 @@
     },
     {
       "t": "3705",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -20987,7 +16830,7 @@
     },
     {
       "t": "3706",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -21030,7 +16873,7 @@
     },
     {
       "t": "3707",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -21073,7 +16916,7 @@
     },
     {
       "t": "3708",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -21116,7 +16959,7 @@
     },
     {
       "t": "3709",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -21159,7 +17002,7 @@
     },
     {
       "t": "3710",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -21202,7 +17045,7 @@
     },
     {
       "t": "3711",
-      "s": "6",
+      "s": "5",
       "r": "SG",
       "stops": [
         {
@@ -23156,7 +18999,7 @@
     },
     {
       "t": "3751",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -23205,7 +19048,7 @@
     },
     {
       "t": "3752",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -23254,7 +19097,7 @@
     },
     {
       "t": "3753",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -23303,7 +19146,7 @@
     },
     {
       "t": "3754",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -23352,7 +19195,7 @@
     },
     {
       "t": "3755",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -23401,7 +19244,7 @@
     },
     {
       "t": "3756",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -23450,7 +19293,7 @@
     },
     {
       "t": "3757",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -23499,7 +19342,7 @@
     },
     {
       "t": "3758",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -23548,7 +19391,7 @@
     },
     {
       "t": "3759",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -23597,7 +19440,7 @@
     },
     {
       "t": "3760",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -23646,7 +19489,7 @@
     },
     {
       "t": "3761",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -23695,7 +19538,7 @@
     },
     {
       "t": "3762",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -23744,7 +19587,7 @@
     },
     {
       "t": "3763",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -23793,7 +19636,7 @@
     },
     {
       "t": "3764",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -23842,7 +19685,7 @@
     },
     {
       "t": "3765",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -23891,7 +19734,7 @@
     },
     {
       "t": "3766",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -23940,7 +19783,7 @@
     },
     {
       "t": "3767",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -23989,7 +19832,7 @@
     },
     {
       "t": "3768",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -24038,7 +19881,7 @@
     },
     {
       "t": "3769",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -24087,7 +19930,7 @@
     },
     {
       "t": "3770",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -24136,7 +19979,7 @@
     },
     {
       "t": "3771",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -24185,7 +20028,7 @@
     },
     {
       "t": "3772",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -24234,7 +20077,7 @@
     },
     {
       "t": "3773",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -24283,7 +20126,7 @@
     },
     {
       "t": "3774",
-      "s": "6",
+      "s": "5",
       "r": "AS",
       "stops": [
         {
@@ -25894,7 +21737,7 @@
     },
     {
       "t": "3813",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -25937,7 +21780,7 @@
     },
     {
       "t": "3814",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -25980,7 +21823,7 @@
     },
     {
       "t": "3815",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26023,7 +21866,7 @@
     },
     {
       "t": "3816",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26066,7 +21909,7 @@
     },
     {
       "t": "3817",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26109,7 +21952,7 @@
     },
     {
       "t": "3818",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26152,7 +21995,7 @@
     },
     {
       "t": "3819",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26195,7 +22038,7 @@
     },
     {
       "t": "3820",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26238,7 +22081,7 @@
     },
     {
       "t": "3821",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26281,7 +22124,7 @@
     },
     {
       "t": "3822",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26324,7 +22167,7 @@
     },
     {
       "t": "3823",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26361,7 +22204,7 @@
     },
     {
       "t": "3824",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26398,7 +22241,7 @@
     },
     {
       "t": "3825",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26435,7 +22278,7 @@
     },
     {
       "t": "3826",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26472,7 +22315,7 @@
     },
     {
       "t": "3827",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26509,7 +22352,7 @@
     },
     {
       "t": "3828",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26552,7 +22395,7 @@
     },
     {
       "t": "3829",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26595,7 +22438,7 @@
     },
     {
       "t": "3830",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26638,7 +22481,7 @@
     },
     {
       "t": "3831",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26681,7 +22524,7 @@
     },
     {
       "t": "3832",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26724,7 +22567,7 @@
     },
     {
       "t": "3833",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26767,7 +22610,7 @@
     },
     {
       "t": "3834",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26810,7 +22653,7 @@
     },
     {
       "t": "3835",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26853,7 +22696,7 @@
     },
     {
       "t": "3836",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26896,7 +22739,7 @@
     },
     {
       "t": "3837",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26939,7 +22782,7 @@
     },
     {
       "t": "3838",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -26982,7 +22825,7 @@
     },
     {
       "t": "3839",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -27019,7 +22862,7 @@
     },
     {
       "t": "3840",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -27056,7 +22899,7 @@
     },
     {
       "t": "3841",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -27093,7 +22936,7 @@
     },
     {
       "t": "3842",
-      "s": "6",
+      "s": "5",
       "r": "SB",
       "stops": [
         {
@@ -29912,7 +25755,7 @@
     },
     {
       "t": "3978",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -29955,7 +25798,7 @@
     },
     {
       "t": "3979",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -29998,7 +25841,7 @@
     },
     {
       "t": "3980",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -30041,7 +25884,7 @@
     },
     {
       "t": "3981",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -30084,7 +25927,7 @@
     },
     {
       "t": "3982",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -30127,7 +25970,7 @@
     },
     {
       "t": "3983",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -30170,7 +26013,7 @@
     },
     {
       "t": "3984",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -30213,7 +26056,7 @@
     },
     {
       "t": "3985",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -30256,7 +26099,7 @@
     },
     {
       "t": "3986",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -30299,7 +26142,7 @@
     },
     {
       "t": "3987",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -30342,7 +26185,7 @@
     },
     {
       "t": "3988",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -30385,7 +26228,7 @@
     },
     {
       "t": "3989",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
@@ -30428,7 +26271,7 @@
     },
     {
       "t": "3990",
-      "s": "7",
+      "s": "6",
       "r": "ER",
       "stops": [
         {
